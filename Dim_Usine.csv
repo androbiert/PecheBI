@@ -1,0 +1,16 @@
+Usine_ID,Nom_Usine,Activite_Principale,Capacite_Jour_Tonnes,Ville
+1,GIPLAIT Pêche,Congélation,50.0,Alger
+2,Conserverie de la Côte,Conserverie,30.0,Oran
+3,SAMHA Industries,Farine de poisson,80.0,Béjaïa
+4,Algérie Surgélés,Congélation,45.0,Annaba
+5,Poissonnerie Centrale,Transformation Filets,25.0,Alger
+6,La Méditerranéenne,Conserverie,35.0,Mostaganem
+7,Frigorifique d'Alger,Congélation,60.0,Alger
+8,Sardine d'Or,Conserverie,40.0,Skikda
+9,Aqua Algérie,Transformation Filets,20.0,Tipaza
+10,Farine du Nord,Farine de poisson,70.0,Oran
+11,Océan Bleu,Congélation,55.0,Cherchell
+12,Conserves Atlantique,Conserverie,28.0,Ghazaouet
+13,TransFish SARL,Transformation Filets,18.0,Bouharoun
+14,Algérie Protéines,Farine de poisson,65.0,El Kala
+15,FrozenSea,Congélation,42.0,Dellys

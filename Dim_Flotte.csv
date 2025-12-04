@@ -1,0 +1,158 @@
+Navire_ID,Matricule,Nom_Navire,Type_Navire,Longueur_M,Annee_Construction,Proprietaire
+1,ALG-16-830,El Amel,Petit Métier,7.5,2008,Coopérative
+2,ALG-16-546,Raïs Hamidou 2,Sardinier,11.9,2021,Privé
+3,ALG-16-605,Lalla Fatma 3,Thonier,27.6,2021,Entreprise Publique
+4,ALG-16-719,El Bahia 4,Chalutier,22.2,2012,Coopérative
+5,ALG-16-981,Neptune 5,Sardinier,13.4,2020,Coopérative
+6,ALG-16-359,Oued El Khir 6,Petit Métier,7.4,2018,Coopérative
+7,ALG-16-607,El Djazair 7,Thonier,27.2,2018,Entreprise Publique
+8,ALG-16-612,Seybouse 8,Chalutier,17.8,2009,Entreprise Publique
+9,ALG-16-254,Chelif 9,Sardinier,14.0,2016,Entreprise Publique
+10,ALG-16-488,El Mansour 10,Chalutier,22.3,2023,Coopérative
+11,ALG-16-588,Tafna 11,Chalutier,23.4,2009,Entreprise Publique
+12,ALG-31-459,Soummam,Sardinier,13.9,2009,Privé
+13,ALG-31-597,El Moudjahid 2,Sardinier,13.9,2008,Coopérative
+14,ALG-31-538,Mazafran 3,Chalutier,23.7,2011,Privé
+15,ALG-31-847,Bouregreg 4,Thonier,27.4,2010,Entreprise Publique
+16,ALG-31-119,Tipasa 5,Sardinier,14.8,2019,Coopérative
+17,ALG-31-234,Macta 6,Thonier,24.6,2018,Entreprise Publique
+18,ALG-31-530,Dahra 7,Chalutier,22.2,2019,Coopérative
+19,ALG-31-338,Rhumel 8,Sardinier,14.8,2020,Privé
+20,ALG-35-315,El Djamila,Thonier,25.7,2019,Privé
+21,ALG-35-022,Atlas 2,Petit Métier,8.5,2016,Entreprise Publique
+22,ALG-35-847,Sahel 3,Thonier,25.5,2019,Privé
+23,ALG-35-712,Méditerranée 4,Petit Métier,9.7,2011,Entreprise Publique
+24,ALG-35-494,El Baraka 5,Petit Métier,10.2,2017,Entreprise Publique
+25,ALG-35-351,El Feth 6,Sardinier,11.4,2017,Entreprise Publique
+26,ALG-35-001,El Izdihar 7,Chalutier,21.0,2020,Privé
+27,ALG-35-024,El Wiam 8,Petit Métier,7.2,2014,Entreprise Publique
+28,ALG-35-574,El Hidaya 9,Petit Métier,9.8,2018,Coopérative
+29,ALG-35-873,El Houda 10,Chalutier,20.4,2017,Privé
+30,ALG-35-283,El Kawthar 11,Petit Métier,7.6,2014,Entreprise Publique
+31,ALG-42-808,El Manar,Sardinier,15.3,2021,Coopérative
+32,ALG-42-616,El Nour 2,Chalutier,21.6,2016,Coopérative
+33,ALG-42-959,El Yaqin 3,Thonier,23.8,2019,Privé
+34,ALG-42-176,Sidi Okba 4,Petit Métier,10.3,2013,Entreprise Publique
+35,ALG-42-150,Emir Abdelkader 5,Petit Métier,9.8,2017,Privé
+36,ALG-42-757,Jugurtha 6,Petit Métier,7.1,2023,Entreprise Publique
+37,ALG-42-455,Massinissa 7,Petit Métier,10.1,2022,Entreprise Publique
+38,ALG-42-892,Tarek Ibn Ziad 8,Petit Métier,8.3,2012,Privé
+39,ALG-42-764,Okba Ibn Nafaa 9,Petit Métier,9.1,2018,Coopérative
+40,ALG-36-913,El Mouahidin,Chalutier,17.8,2020,Privé
+41,ALG-36-962,El Amel 2,Thonier,26.1,2012,Coopérative
+42,ALG-36-265,Raïs Hamidou 3,Sardinier,14.4,2018,Entreprise Publique
+43,ALG-36-800,Lalla Fatma 4,Sardinier,14.0,2017,Entreprise Publique
+44,ALG-36-275,El Bahia 5,Petit Métier,8.3,2017,Entreprise Publique
+45,ALG-36-581,Neptune 6,Chalutier,17.5,2011,Entreprise Publique
+46,ALG-36-648,Oued El Khir 7,Sardinier,14.6,2012,Coopérative
+47,ALG-36-644,El Djazair 8,Thonier,23.8,2008,Entreprise Publique
+48,ALG-36-447,Seybouse 9,Chalutier,23.0,2009,Privé
+49,ALG-21-614,Chelif,Thonier,27.7,2009,Entreprise Publique
+50,ALG-21-676,El Mansour 2,Chalutier,21.3,2023,Privé
+51,ALG-21-597,Tafna 3,Thonier,24.6,2014,Coopérative
+52,ALG-21-896,Soummam 4,Thonier,25.1,2023,Entreprise Publique
+53,ALG-21-184,El Moudjahid 5,Sardinier,14.6,2016,Privé
+54,ALG-21-122,Mazafran 6,Petit Métier,8.4,2023,Entreprise Publique
+55,ALG-21-542,Bouregreg 7,Sardinier,15.9,2010,Coopérative
+56,ALG-21-982,Tipasa 8,Thonier,27.5,2016,Privé
+57,ALG-21-257,Macta 9,Petit Métier,8.4,2023,Entreprise Publique
+58,ALG-21-291,Dahra 10,Chalutier,17.3,2012,Coopérative
+59,ALG-21-967,Rhumel 11,Petit Métier,10.5,2011,Privé
+60,ALG-21-530,El Djamila 12,Petit Métier,8.5,2015,Entreprise Publique
+61,ALG-23-828,Atlas,Petit Métier,9.4,2021,Privé
+62,ALG-23-041,Sahel 2,Chalutier,20.0,2015,Coopérative
+63,ALG-23-007,Méditerranée 3,Sardinier,13.3,2020,Entreprise Publique
+64,ALG-23-291,El Baraka 4,Sardinier,12.2,2013,Entreprise Publique
+65,ALG-23-798,El Feth 5,Chalutier,17.8,2020,Privé
+66,ALG-23-347,El Izdihar 6,Chalutier,18.9,2010,Entreprise Publique
+67,ALG-23-218,El Wiam 7,Sardinier,11.6,2023,Coopérative
+68,ALG-23-529,El Hidaya 8,Chalutier,22.7,2013,Entreprise Publique
+69,ALG-23-223,El Houda 9,Chalutier,18.7,2019,Coopérative
+70,ALG-23-612,El Kawthar 10,Petit Métier,9.1,2023,Privé
+71,ALG-23-963,El Manar 11,Thonier,23.9,2015,Privé
+72,ALG-27-543,El Nour,Chalutier,17.5,2010,Privé
+73,ALG-27-842,El Yaqin 2,Thonier,24.2,2015,Entreprise Publique
+74,ALG-27-974,Sidi Okba 3,Sardinier,13.4,2010,Coopérative
+75,ALG-27-812,Emir Abdelkader 4,Sardinier,12.2,2019,Coopérative
+76,ALG-27-918,Jugurtha 5,Chalutier,18.6,2022,Privé
+77,ALG-27-035,Massinissa 6,Petit Métier,10.5,2021,Entreprise Publique
+78,ALG-27-024,Tarek Ibn Ziad 7,Chalutier,23.7,2012,Coopérative
+79,ALG-27-042,Okba Ibn Nafaa 8,Thonier,24.0,2017,Entreprise Publique
+80,ALG-27-457,El Mouahidin 9,Chalutier,22.5,2008,Entreprise Publique
+81,ALG-27-265,El Amel 10,Chalutier,17.3,2018,Entreprise Publique
+82,ALG-13-167,Raïs Hamidou,Sardinier,14.5,2021,Entreprise Publique
+83,ALG-13-162,Lalla Fatma 2,Chalutier,22.1,2008,Privé
+84,ALG-13-351,El Bahia 3,Thonier,24.4,2013,Entreprise Publique
+85,ALG-13-415,Neptune 4,Thonier,24.2,2010,Coopérative
+86,ALG-13-924,Oued El Khir 5,Chalutier,21.3,2023,Privé
+87,ALG-13-700,El Djazair 6,Chalutier,22.4,2019,Privé
+88,ALG-13-448,Seybouse 7,Chalutier,21.4,2010,Entreprise Publique
+89,ALG-13-778,Chelif 8,Chalutier,21.6,2021,Coopérative
+90,ALG-13-897,El Mansour 9,Sardinier,13.4,2019,Coopérative
+91,ALG-13-035,Tafna 10,Thonier,26.2,2021,Entreprise Publique
+92,ALG-13-383,Soummam 11,Thonier,24.1,2022,Coopérative
+93,ALG-13-041,El Moudjahid 12,Sardinier,11.7,2008,Coopérative
+94,ALG-43-575,Mazafran,Thonier,26.8,2023,Coopérative
+95,ALG-43-214,Bouregreg 2,Thonier,23.6,2017,Entreprise Publique
+96,ALG-43-358,Tipasa 3,Sardinier,15.5,2021,Privé
+97,ALG-43-091,Macta 4,Sardinier,12.6,2021,Coopérative
+98,ALG-43-564,Dahra 5,Thonier,23.3,2008,Coopérative
+99,ALG-43-734,Rhumel 6,Chalutier,21.9,2022,Entreprise Publique
+100,ALG-43-614,El Djamila 7,Sardinier,12.6,2010,Privé
+101,ALG-43-135,Atlas 8,Sardinier,11.6,2018,Entreprise Publique
+102,ALG-43-693,Sahel 9,Thonier,24.9,2015,Privé
+103,ALG-06-741,Méditerranée,Petit Métier,7.5,2020,Coopérative
+104,ALG-06-937,El Baraka 2,Chalutier,17.3,2018,Privé
+105,ALG-06-214,El Feth 3,Sardinier,11.1,2016,Privé
+106,ALG-06-012,El Izdihar 4,Thonier,26.4,2019,Entreprise Publique
+107,ALG-06-175,El Wiam 5,Sardinier,12.7,2016,Coopérative
+108,ALG-06-744,El Hidaya 6,Thonier,27.9,2022,Privé
+109,ALG-06-640,El Houda 7,Petit Métier,9.3,2014,Coopérative
+110,ALG-06-952,El Kawthar 8,Chalutier,20.2,2008,Privé
+111,ALG-06-393,El Manar 9,Chalutier,23.3,2013,Entreprise Publique
+112,ALG-06-513,El Nour 10,Petit Métier,7.5,2016,Coopérative
+113,ALG-06-767,El Yaqin 11,Sardinier,11.8,2016,Entreprise Publique
+114,ALG-06-052,Sidi Okba 12,Sardinier,12.0,2017,Coopérative
+115,ALG-42-618,Emir Abdelkader,Sardinier,12.7,2013,Privé
+116,ALG-42-227,Jugurtha 2,Petit Métier,10.2,2008,Privé
+117,ALG-42-216,Massinissa 3,Chalutier,19.3,2015,Privé
+118,ALG-42-331,Tarek Ibn Ziad 4,Petit Métier,10.2,2019,Privé
+119,ALG-42-031,Okba Ibn Nafaa 5,Sardinier,12.4,2019,Coopérative
+120,ALG-42-439,El Mouahidin 6,Petit Métier,7.7,2009,Coopérative
+121,ALG-42-156,El Amel 7,Thonier,23.8,2015,Coopérative
+122,ALG-42-369,Raïs Hamidou 8,Sardinier,12.7,2016,Coopérative
+123,ALG-42-196,Lalla Fatma 9,Sardinier,11.1,2009,Privé
+124,ALG-42-490,El Bahia 10,Chalutier,19.3,2022,Coopérative
+125,ALG-42-739,Neptune 11,Chalutier,22.8,2010,Entreprise Publique
+126,ALG-42-969,Oued El Khir 12,Chalutier,18.6,2020,Entreprise Publique
+127,ALG-02-547,El Djazair,Sardinier,11.2,2020,Privé
+128,ALG-02-280,Seybouse 2,Thonier,27.6,2023,Privé
+129,ALG-02-026,Chelif 3,Chalutier,19.4,2008,Entreprise Publique
+130,ALG-02-453,El Mansour 4,Sardinier,14.4,2021,Coopérative
+131,ALG-02-489,Tafna 5,Thonier,27.8,2011,Privé
+132,ALG-02-727,Soummam 6,Thonier,23.9,2020,Coopérative
+133,ALG-02-066,El Moudjahid 7,Thonier,26.8,2014,Coopérative
+134,ALG-02-865,Mazafran 8,Sardinier,11.5,2021,Privé
+135,ALG-02-361,Bouregreg 9,Petit Métier,8.3,2014,Privé
+136,ALG-02-809,Tipasa 10,Thonier,26.7,2008,Entreprise Publique
+137,ALG-02-836,Macta 11,Thonier,24.9,2012,Coopérative
+138,ALG-02-333,Dahra 12,Sardinier,11.8,2015,Coopérative
+139,ALG-18-441,Rhumel,Chalutier,20.4,2015,Coopérative
+140,ALG-18-340,El Djamila 2,Petit Métier,8.9,2020,Entreprise Publique
+141,ALG-18-281,Atlas 3,Petit Métier,10.0,2015,Privé
+142,ALG-18-919,Sahel 4,Thonier,23.8,2023,Privé
+143,ALG-18-952,Méditerranée 5,Petit Métier,9.3,2019,Privé
+144,ALG-18-942,El Baraka 6,Chalutier,19.8,2022,Coopérative
+145,ALG-18-745,El Feth 7,Petit Métier,7.4,2019,Coopérative
+146,ALG-18-632,El Izdihar 8,Thonier,26.1,2008,Entreprise Publique
+147,ALG-18-366,El Wiam 9,Thonier,27.9,2009,Privé
+148,ALG-18-416,El Hidaya 10,Thonier,24.8,2012,Coopérative
+149,ALG-18-518,El Houda 11,Chalutier,18.4,2020,Coopérative
+150,ALG-15-697,El Kawthar,Chalutier,23.1,2020,Entreprise Publique
+151,ALG-15-832,El Manar 2,Sardinier,14.6,2017,Privé
+152,ALG-15-618,El Nour 3,Sardinier,11.2,2014,Coopérative
+153,ALG-15-645,El Yaqin 4,Petit Métier,9.7,2010,Privé
+154,ALG-15-225,Sidi Okba 5,Thonier,24.8,2023,Privé
+155,ALG-15-317,Emir Abdelkader 6,Sardinier,15.3,2015,Coopérative
+156,ALG-15-695,Jugurtha 7,Sardinier,12.3,2019,Coopérative
+157,ALG-15-484,Massinissa 8,Sardinier,11.3,2023,Entreprise Publique

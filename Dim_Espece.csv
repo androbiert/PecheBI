@@ -1,0 +1,21 @@
+Espece_ID,Nom_Commercial,Nom_Scientifique,Famille,Statut_IUCN,Type_Elevage
+1,Sardine,Sardina pilchardus,Pélagique,Préoccupation mineure,Sauvage
+2,Anchois,Engraulis encrasicolus,Pélagique,Préoccupation mineure,Sauvage
+3,Pageot,Pagellus erythrinus,Démersal,Préoccupation mineure,Sauvage
+4,Merlu,Merluccius merluccius,Démersal,Vulnérable,Sauvage
+5,Rouget,Mullus barbatus,Démersal,Préoccupation mineure,Sauvage
+6,Sole,Solea solea,Démersal,Préoccupation mineure,Sauvage
+7,Crevette rose,Parapenaeus longirostris,Crustacé,Préoccupation mineure,Sauvage
+8,Crevette rouge,Aristeus antennatus,Crustacé,Préoccupation mineure,Sauvage
+9,Poulpe,Octopus vulgaris,Céphalopode,Préoccupation mineure,Sauvage
+10,Seiche,Sepia officinalis,Céphalopode,Préoccupation mineure,Sauvage
+11,Thon rouge,Thunnus thynnus,Pélagique,En danger,Sauvage
+12,Espadon,Xiphias gladius,Pélagique,Préoccupation mineure,Sauvage
+13,Tilapia du Nil,Oreochromis niloticus,Dulcicole,Préoccupation mineure,Élevage
+14,Loup de mer,Dicentrarchus labrax,Démersal,Préoccupation mineure,Élevage
+15,Dorade royale,Sparus aurata,Démersal,Préoccupation mineure,Élevage
+16,Carpe commune,Cyprinus carpio,Dulcicole,Vulnérable,Élevage
+17,Silure,Silurus glanis,Dulcicole,Préoccupation mineure,Élevage
+18,Gambas,Penaeus monodon,Crustacé,Préoccupation mineure,Élevage
+19,Anguille,Anguilla anguilla,Dulcicole,En danger critique,Sauvage
+20,Maquereau,Scomber scombrus,Pélagique,Préoccupation mineure,Sauvage
